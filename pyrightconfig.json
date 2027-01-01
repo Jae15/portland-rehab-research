@@ -1,0 +1,8 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "include": ["*.py", "tests"],
+  "exclude": [".venv", "data"],
+  "typeCheckingMode": "basic",
+  "extraPaths": ["."]
+}
